@@ -1,0 +1,122 @@
+
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Розклад занять груп</title>
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background-color: lightgreen;
+            margin: 8px;
+        }
+
+        .days {
+            width: 100%;
+            text-align: center;
+            font-size: 18px;
+            padding-top: 20px;
+        }
+
+        h1 {
+            text-align: center;
+            color: red;
+            font-family: Arial;
+            margin-top: 75px;
+        }
+
+        .space {
+            height: 650px;
+        }
+
+        .schedule {
+            width: 75%;
+            margin: auto;
+            border-collapse: collapse;
+        }
+
+        .schedule th, .schedule td {
+            border: 1px solid #555;
+            padding: 12px;
+        }
+
+        th {
+            background-color: lightblue;
+        }
+
+        .table-title {
+            color: red;
+            font-size: 32px;
+            text-align: center;
+            background-color: lightgreen;
+        }
+
+        .day-name {
+            text-align: center;
+        }
+
+        .bottom-space {
+            height: 800px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <table class="days">
+        <tr>
+            <td><a href="#ПН">Понеділок</a></td>
+            <td>Вівторок</td>
+            <td>Середа</td>
+            <td>Четвер</td>
+            <td>П'ятниця</td>
+            <td>Субота</td>
+        </tr>
+    </table>
+
+    <h1>Розклад занять груп</h1>
+
+    <div class="space"></div>
+
+    <table class="schedule">
+        <tr>
+            <th colspan="3" class="table-title">
+                <a name="ПН"></a>
+                Розклад занять груп
+            </th>
+        </tr>
+
+        <tr>
+            <th>День</th>
+            <th>Час</th>
+            <th>Предмет</th>
+        </tr>
+
+        <tr>
+            <td rowspan="3" class="day-name">
+                Понеділок
+            </td>
+            <td>08:30</td>
+            <td>Веб-програмування</td>
+        </tr>
+
+        <tr>
+            <td>10:10</td>
+            <td>Програмування</td>
+        </tr>
+
+        <tr>
+            <td>11:50</td>
+            <td>Комп'ютерні мережі</td>
+        </tr>
+    </table>
+
+    <div class="bottom-space"></div>
+
+</body>
+</html>
+
